@@ -1,0 +1,211 @@
+/* Cyber-Tech Theme for Flask Todo App */
+
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #f1f5f9 !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #f1f5f9 !important;
+}
+
+.card-title {
+    color: #f1f5f9 !important;
+}
+
+.form-label {
+    color: #f1f5f9 !important;
+}
+
+.text-muted {
+    color: #f1f5f9 !important;
+}
+
+.task-completed {
+    color: #f1f5f9 !important;
+    text-decoration: line-through;
+}
+
+.priority-low {
+    color: #10b981 !important;
+}
+
+.priority-medium {
+    color: #f59e0b !important;
+}
+
+.priority-high {
+    color: #ef4444 !important;
+}
+
+.navbar {
+    background: rgba(30, 41, 59, 0.95) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #14b8a6;
+}
+
+.navbar-brand {
+    color: #14b8a6 !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: #f1f5f9 !important;
+}
+
+.card {
+    background: #1e2937;
+    border: 1px solid #14b8a6;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(20, 184, 166, 0.1);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 15px rgba(20, 184, 166, 0.2);
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #14b8a6 0%, #22d3ee 100%);
+    border: none;
+    color: #0f172a;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #22d3ee 0%, #14b8a6 100%);
+    box-shadow: 0 0 20px rgba(20, 184, 166, 0.5);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: #374151;
+    border: 1px solid #14b8a6;
+    color: #f1f5f9;
+}
+
+.btn-secondary:hover {
+    background: #4b5563;
+    color: #22d3ee;
+}
+
+.btn-success {
+    background: #10b981;
+    border: none;
+}
+
+.btn-success:hover {
+    background: #059669;
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.5);
+}
+
+.btn-danger {
+    background: #ef4444;
+    border: none;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+}
+
+.form-control {
+    background: #374151;
+    border: 1px solid #14b8a6;
+    color: #f1f5f9;
+}
+
+.form-control:focus {
+    background: #374151;
+    border-color: #22d3ee;
+    color: #f1f5f9;
+    box-shadow: 0 0 0 0.2rem rgba(20, 184, 166, 0.25);
+}
+
+.table {
+    color: #f1f5f9;
+}
+
+.table thead th {
+    border-bottom: 2px solid #14b8a6;
+    color: #22d3ee;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #374151;
+}
+
+.alert {
+    border-radius: 8px;
+    border: 1px solid #14b8a6;
+}
+
+.alert-success {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.alert-danger {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+.footer {
+    background: rgba(30, 41, 59, 0.95);
+    color: #e5ebf3;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.priority-low {
+    color: #10b981;
+}
+
+.priority-medium {
+    color: #f59e0b;
+}
+
+.priority-high {
+    color: #ef4444;
+}
+
+.task-completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.filter-btn {
+    margin: 0 5px;
+}
+
+.card-text {
+    color: #f1f5f9 !important;
+}
+
+small {
+    color: #f1f5f9 !important;
+}
+
+::placeholder {
+    color: #94a3b8 !important;
+}
+
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        margin-bottom: 5px;
+    }
+}
